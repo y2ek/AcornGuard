@@ -1,0 +1,22 @@
+<!doctype html>
+<html lang="zh-CN">
+<head>
+<meta charset="utf-8">
+<title>橡果卫队 · ACORN GUARD</title>
+<meta name="viewport" content="width=device-width,initial-scale=1,viewport-fit=cover,maximum-scale=1,user-scalable=no">
+<meta name="theme-color" content="#8be1ef">
+<style>
+*{margin:0;box-sizing:border-box}
+body{background:#87d6ed;overflow:hidden;color:#fff;font:800 18px system-ui,"Microsoft YaHei",sans-serif;user-select:none;touch-action:none}
+canvas,#loading,#rotate,#access{display:block;width:100%;height:100%;position:fixed;inset:0}
+#loading,#rotate{display:flex;align-items:center;justify-content:center;background:linear-gradient(#39b4f2,#bcf5fb);text-shadow:0 2px 3px #255e8b;letter-spacing:3px}
+#access{pointer-events:none}button{pointer-events:none;background:transparent;border:0;position:absolute;border-radius:20px}button:focus-visible{outline:4px solid #fff5ab}
+#rotate{display:none}
+@media(orientation:portrait){#rotate{display:flex}}
+</style>
+</head>
+<body>
+<canvas id="game"></canvas><canvas id="ui"></canvas><div id="access"></div>
+<div id="loading">橡果卫队正在集结…</div><div id="rotate">请横屏游玩《橡果卫队》</div>
+<script src="game.js"></script>
+</body></html>

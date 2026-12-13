@@ -1,0 +1,20 @@
+# Local dependencies and tooling
+node_modules/
+__pycache__/
+*.py[cod]
+*.log
+.env
+.env.*
+!.env.example
+.DS_Store
+Thumbs.db
+.idea/
+.vscode/
+
+# Local test captures and intermediate video/audio
+/media/checks/
+/media/preview.mp4
+/media/preview-sheet.jpg
+/media/*-silent.mp4
+/media/*-fx.f32
+*.zip
